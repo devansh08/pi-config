@@ -1,0 +1,34 @@
+{
+  "packages": [],
+  "lastChangelogVersion": "1.12.0",
+  "theme": "theme",
+  "showHardwareCursor": false,
+  "editorPaddingX": 1,
+  "enableInstallTelemetry": false,
+  "doubleEscapeAction": "tree",
+  "warnings": {
+    "anthropicExtraUsage": false
+  },
+  "terminal": {
+    "imageWidthCells": 120
+  },
+  "images": {
+    "autoResize": false
+  },
+  "autocompleteMaxVisible": 10,
+  "quietStartup": true,
+  "hideThinkingBlock": true,
+  "compaction": {
+    "enabled": true
+  },
+  "defaultTools": [
+    "read",
+    "edit",
+    "write",
+    "bash",
+    "grep",
+    "find",
+    "ls"
+  ],
+  "defaultThinkingLevel": "high"
+}
