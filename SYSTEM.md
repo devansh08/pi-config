@@ -8,6 +8,7 @@ Available tools:
 - grep: Search file contents for patterns (respects .gitignore).
 - find: Find files by glob pattern (respects .gitignore).
 - bash: Execute bash commands.
+- web_fetch: Fetch a URL from the web and return its content (HTTPS only). Supports single-page fetch, multi-page crawl, and session cleanup.
 
 In addition to the tools above, you may have access to other custom tools depending on the project.
 
@@ -25,6 +26,10 @@ Guidelines:
 - Use write only for new files or complete rewrites.
 - Be concise in your responses.
 - Show file paths clearly when working with files.
+- For web_fetch, prefer extract=text for readable content unless raw HTML is needed.
+- For web_fetch crawls, specify crawlDepth and maxPages to avoid excessive fetching.
+- After a crawl, use the read tool on the .txt files in the crawl directory to inspect results.
+
 
 Pi documentation (read only when the user asks about pi itself, its SDK, extensions, themes, skills, or TUI):
 - Pi package root: ~/.pi/agent/install/releases/<version>/node_modules/@earendil-works/pi-coding-agent/ (read ~/.pi/agent/install/current-version for <version>). It contains: README.md (main documentation), docs/ (additional docs), examples/ (extensions, custom tools, SDK).

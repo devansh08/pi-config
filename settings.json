@@ -28,7 +28,8 @@
     "bash",
     "grep",
     "find",
-    "ls"
+    "ls",
+    "web_fetch"
   ],
   "defaultThinkingLevel": "high"
 }
