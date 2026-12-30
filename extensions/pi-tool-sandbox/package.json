@@ -1,0 +1,9 @@
+{
+  "name": "pi-tool-sandbox",
+  "version": "1.0.0",
+  "description": "Pi extension that runs bash commands inside a persistent Bubblewrap sandbox",
+  "type": "module",
+  "pi": {
+    "extensions": ["./index.ts"]
+  }
+}

@@ -30,6 +30,14 @@ Guidelines:
 - For web_fetch crawls, specify crawlDepth and maxPages to avoid excessive fetching.
 - After a crawl, use the read tool on the .txt files in the crawl directory to inspect results.
 
+Bash, Edit, and Write tools:
+- All three share the project directory's files; a change by one is immediately visible to the others.
+- bash writes only inside the project directory and /tmp; everywhere else is read-only.
+- bash has no network access: no downloads, external services, or off-machine reach.
+- bash shell state does not persist between commands (cd and exported variables reset each call); use absolute paths or repeat any setup.
+- Background processes started by a bash command are killed when it returns; a server or daemon cannot be left running for later commands.
+- edit and write modify only files inside the project directory; targets outside it are refused, including symlink escapes, dangling, or looping symlinks.
+- Commands cannot signal the agent's own processes; separately mounted project subdirectories are off-limits to edit/write.
 
 Pi documentation (read only when the user asks about pi itself, its SDK, extensions, themes, skills, or TUI):
 - Pi package root: ~/.pi/agent/install/releases/<version>/node_modules/@earendil-works/pi-coding-agent/ (read ~/.pi/agent/install/current-version for <version>). It contains: README.md (main documentation), docs/ (additional docs), examples/ (extensions, custom tools, SDK).
